@@ -7,7 +7,7 @@ export const FooterBottom = () => {
     <div className=" border-t border-white/10 pt-8 pb-12">
       <div className="flex flex-col items-center justify-between gap-6 text-sm text-gray-400 md:flex-row">
         
-        <p className="text-center md:text-left">
+        <p className="text-center md:text-left text-xs sm:text-sm">
           © 2023 - {currentYear} Sreshta-Ayurvedic Way of Advanced Care.{" "}
           <br className="md:hidden" />
           All rights reserved.
