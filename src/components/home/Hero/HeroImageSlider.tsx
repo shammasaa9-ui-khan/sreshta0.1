@@ -65,9 +65,9 @@ export const HeroImageSlider = ({ itemVariants }: HeroImageSliderProps) => {
             sizes="(max-width: 1024px) 100vw, 50vw"
             className={`object-contain ${
               sliderImages[currentIndex].id === 2
-                ? "scale-90 lg:-translate-y-6 lg:[mask-image:linear-gradient(to_bottom,black_68%,transparent_88%)]"
+                ? "scale-90 lg:-translate-y-6 lg:[mask-image:linear-gradient(to_bottom,black_68%,transparent_80%)]"
                 : sliderImages[currentIndex].id === 3
-                  ? "lg:[mask-image:linear-gradient(to_bottom,black_55%,transparent_78%)]"
+                  ? "[mask-image:linear-gradient(to_bottom,black_82%,transparent_96%)] lg:[mask-image:linear-gradient(to_bottom,black_55%,transparent_78%)]"
                   : ""
             }`}
             priority
