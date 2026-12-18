@@ -6,10 +6,11 @@ interface HeroContentProps {
   itemVariants: Variants;
 }
 
+export const heroParagraphText =
+  "Sreshta Multispeciality Ayurveda Research & Therapeutics Pvt. Ltd. Classical Wisdom. Clinical Excellence. Compassionate Care. Sreshta brings authentic classical Ayurveda and modern clinical understanding together through specialized treatments, personalized therapies, preventive healthcare, rehabilitation, maternal care, and holistic wellness. With a commitment to research, clinical excellence, and compassionate care, we aim to restore balance, nurture health, and enhance quality of life.";
+
 export const HeroContent = ({ itemVariants }: HeroContentProps) => {
-  // Store the paragraph text as a single string so we can easily map through it word-by-word
-  const paragraphText =
-    "Sreshta Multispeciality Ayurveda Research & Therapeutics Pvt. Ltd. Classical Wisdom. Clinical Excellence. Compassionate Care. Sreshta brings authentic classical Ayurveda and modern clinical understanding together through specialized treatments, personalized therapies, preventive healthcare, rehabilitation, maternal care, and holistic wellness. With a commitment to research, clinical excellence, and compassionate care, we aim to restore balance, nurture health, and enhance quality of life.";
+  const paragraphText = heroParagraphText;
 
   return (
     <>
@@ -28,13 +29,12 @@ export const HeroContent = ({ itemVariants }: HeroContentProps) => {
       </div>
 
       {/* 2. Heading Animation (Line-by-Line with your custom mobile breaks) */}
-      <h1 className="mt-2 mb-5 font-serif text-2xl sm:text-4xl md:text-4xl lg:text-5xl xl:text-6xl leading-[1.4] md:leading-[1.12] text-[#1F3D35] tracking-tight text-left">
+      <h1 className="mt-2 mb-5 font-serif text-xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl leading-[1.3] md:leading-[1.12] text-[#1F3D35] tracking-tight text-center lg:text-left">
         <span className="inline-block overflow-hidden align-bottom pb-1 md:pb-2">
           <motion.span variants={itemVariants} className="inline-block">
             Sreshta
           </motion.span>
         </span>{" "}
-        <br className="block md:hidden" />
         <span className="inline-block overflow-hidden align-bottom pb-1 md:pb-2">
           <motion.span variants={itemVariants} className="inline-block">
             Ayurvedic
@@ -46,13 +46,11 @@ export const HeroContent = ({ itemVariants }: HeroContentProps) => {
             Way of
           </motion.span>
         </span>{" "}
-        <br className="block md:hidden" />
         <span className="inline-block overflow-hidden align-bottom pb-1 md:pb-2">
           <motion.span variants={itemVariants} className="inline-block">
             Advanced
           </motion.span>
         </span>{" "}
-        <br className="block md:hidden" />
         <span className="inline-block overflow-hidden align-bottom pb-1 md:pb-2">
           <motion.span variants={itemVariants} className="inline-block">
             Care
@@ -62,7 +60,7 @@ export const HeroContent = ({ itemVariants }: HeroContentProps) => {
 
       {/* 3. Paragraph Animation (Word-by-Word) */}
       {/* FIXED: Added "hidden md:block" to hide this paragraph on mobile phones */}
-      <p className="hidden md:block text-base sm:text-lg leading-relaxed text-[#1F3D35]/80 max-w-xl text-left mx-0">
+      <p className="hidden lg:block text-base sm:text-lg leading-relaxed text-[#1F3D35]/80 max-w-xl text-justify mx-0">
         {paragraphText.split(" ").map((word, index) => (
           <span
             key={index}

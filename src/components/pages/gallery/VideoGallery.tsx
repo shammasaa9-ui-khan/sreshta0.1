@@ -130,7 +130,13 @@ export const VideoGallery = () => {
                 <div className="relative h-[250px] sm:h-[300px] w-full rounded-2xl overflow-hidden bg-gray-900 shadow-lg">
                   {video.videoSrc ? (
                     <video
-                      src={`${video.videoSrc}#t=2`}
+                      src={`${video.videoSrc}${
+                        video.videoSrc.includes("sreshta.mp4")
+                          ? "#t=8"
+                          : video.videoSrc.includes("exterior")
+                            ? "#t=6"
+                            : "#t=2"
+                      }`}
                       muted
                       playsInline
                       preload="metadata"

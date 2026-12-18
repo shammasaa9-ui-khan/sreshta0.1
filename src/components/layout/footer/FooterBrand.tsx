@@ -24,10 +24,10 @@ export const FooterBrand = () => {
         Providing authentic Ayurvedic healthcare, personalized treatments, and holistic wellness solutions designed to restore balance and grant you a healthier life.
       </p> */}
 
-      {/* Social Icons */}
-      <div className="mt-8 flex gap-4">
+      {/* Social Icons (Desktop/Tablet) */}
+      <div className="mt-8 hidden md:flex gap-4">
         <a
-          href="https://facebook.com"
+          href="https://www.facebook.com/share/19yHE1CgRk/"
           target="_blank"
           rel="noopener noreferrer"
           className="flex h-10 w-10 items-center justify-center rounded-full bg-white/5 text-gray-300 transition-all duration-300 hover:bg-[#C9A86A] hover:text-white"
@@ -36,7 +36,7 @@ export const FooterBrand = () => {
         </a>
 
         <a
-          href="https://instagram.com"
+          href="https://www.instagram.com/sreshtamultispeciality?cnvx=MW4zeXQzOGEwa3Ribg=="
           target="_blank"
           rel="noopener noreferrer"
           className="flex h-10 w-10 items-center justify-center rounded-full bg-white/5 text-gray-300 transition-all duration-300 hover:bg-[#C9A86A] hover:text-white"
@@ -45,16 +45,7 @@ export const FooterBrand = () => {
         </a>
 
         <a
-          href="https://x.com"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="flex h-10 w-10 items-center justify-center rounded-full bg-white/5 text-gray-300 transition-all duration-300 hover:bg-[#C9A86A] hover:text-white"
-        >
-          <FaXTwitter size={18} />
-        </a>
-
-        <a
-          href="https://youtube.com"
+          href="https://youtube.com/@sreshtayurveda?si=fbyOL57SOqQSkfL-"
           target="_blank"
           rel="noopener noreferrer"
           className="flex h-10 w-10 items-center justify-center rounded-full bg-white/5 text-gray-300 transition-all duration-300 hover:bg-[#C9A86A] hover:text-white"

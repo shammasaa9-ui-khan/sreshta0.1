@@ -85,13 +85,17 @@ export const ContactSplitBlock = () => {
               </h4>
               <div className="flex gap-3">
                 <a
-                  href="#"
+                  href="https://www.facebook.com/share/19yHE1CgRk/"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="w-10 h-10 rounded-full bg-[#2F5D50] flex items-center justify-center text-white hover:bg-[#C9A86A] transition-colors shadow-sm"
                 >
                   <FaFacebookF className="w-4 h-4" />
                 </a>
                 <a
-                  href="#"
+                  href="https://www.instagram.com/sreshtamultispeciality?cnvx=MW4zeXQzOGEwa3Ribg=="
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="w-10 h-10 rounded-full bg-[#2F5D50] flex items-center justify-center text-white hover:bg-[#C9A86A] transition-colors shadow-sm"
                 >
                   <FaInstagram className="w-[18px] h-[18px]" />
@@ -100,7 +104,9 @@ export const ContactSplitBlock = () => {
                   <FaTwitter className="w-[18px] h-[18px]" />
                 </a> */}
                 <a
-                  href="#"
+                  href="https://youtube.com/@sreshtayurveda?si=fbyOL57SOqQSkfL-"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="w-10 h-10 rounded-full bg-[#2F5D50] flex items-center justify-center text-white hover:bg-[#C9A86A] transition-colors shadow-sm"
                 >
                   <FaYoutube className="w-[18px] h-[18px]" />

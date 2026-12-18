@@ -7,29 +7,18 @@ import { motion, AnimatePresence, Variants } from "framer-motion";
 const sliderImages = [
   {
     id: 1,
-    src: "/images/hero/1.webp",
-    alt: "Sreshta Premium Facility Exterior",
+    src: "/images/hero/slide-1.webp",
+    alt: "Authentic Ayurvedic Herbs and Therapies",
   },
   {
     id: 2,
-    src: "/images/hero/2.webp",
-    alt: "Authentic Ayurvedic Treatment Spaces",
+    src: "/images/hero/building-slide-10.webp",
+    alt: "Sreshta Multispeciality Ayurveda Clinic",
   },
   {
     id: 3,
-    src: "/images/hero/3.webp",
-    alt: "Authentic Ayurvedic Treatment Spaces",
-  },
-  {
-    id: 4,
-    src: "/images/hero/4.webp",
-    alt: "Authentic Ayurvedic Treatment Spaces",
-  },
-
-  {
-    id: 5,
-    src: "/images/hero/6.webp",
-    alt: "Authentic Ayurvedic Treatment Spaces",
+    src: "/images/hero/slide-3.webp",
+    alt: "Sreshta Expert Ayurvedic Doctors",
   },
 ];
 
@@ -51,10 +40,10 @@ export const HeroImageSlider = ({ itemVariants }: HeroImageSliderProps) => {
   return (
     <motion.div
       variants={itemVariants}
-      className="relative w-full h-95 sm:h-12 md:h-130 lg:h-145 lg:rounded-xl overflow-hidden rounded-xl border border-white/10 group shadow-2xl"
+      className="relative w-full h-[210px] sm:h-[260px] md:h-130 lg:h-145 overflow-hidden group"
     >
       {/* Cinematic Wipe & Scale Loop */}
-      <AnimatePresence>
+      <AnimatePresence initial={false}>
         <motion.div
           key={currentIndex}
           // The wipe starts from the right side, slightly zoomed in
@@ -73,30 +62,18 @@ export const HeroImageSlider = ({ itemVariants }: HeroImageSliderProps) => {
             src={sliderImages[currentIndex].src}
             alt={sliderImages[currentIndex].alt}
             fill
-            className="object-cover"
+            sizes="(max-width: 1024px) 100vw, 50vw"
+            className={`object-contain ${
+              sliderImages[currentIndex].id === 2
+                ? "scale-90 lg:-translate-y-6 lg:[mask-image:linear-gradient(to_bottom,black_68%,transparent_88%)]"
+                : sliderImages[currentIndex].id === 3
+                  ? "lg:[mask-image:linear-gradient(to_bottom,black_55%,transparent_78%)]"
+                  : ""
+            }`}
             priority
           />
         </motion.div>
       </AnimatePresence>
-
-      {/* Luxury Minimal Mask Overlay (keeps pagination visible) */}
-      <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent pointer-events-none z-10" />
-
-      {/* Subtle Slider Pagination Lines */}
-      <div className="absolute bottom-6 left-1/2 -translate-x-1/2 flex gap-2 z-20">
-        {sliderImages.map((_, idx) => (
-          <button
-            key={idx}
-            onClick={() => setCurrentIndex(idx)}
-            className={`h-1 rounded-full transition-all duration-500 ease-out ${
-              currentIndex === idx
-                ? "w-8 bg-[#C9A86A]"
-                : "w-2 bg-white/40 hover:bg-white/70"
-            }`}
-            aria-label={`Go to slide ${idx + 1}`}
-          />
-        ))}
-      </div>
     </motion.div>
   );
 };
