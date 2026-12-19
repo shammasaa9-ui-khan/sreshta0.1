@@ -184,6 +184,16 @@ export const services = [
         benefits:
           "Lightens melasma patches, protects against sun damage, evens out the complexion, and promotes clear, healthy skin.",
       },
+      {
+        title: "Hydra Facial",
+        malayalam: "ഹൈഡ്ര ഫേഷ്യൽ",
+        image: "/images/services/each/hydra-facial-2.webp",
+        description:
+          "A deep cleansing and hydrating facial treatment that gently exfoliates, removes impurities, unclogs pores and nourishes the skin with essential hydration for a fresh, smooth and radiant glow.",
+        focus: "Deep cleansing, gentle exfoliation, pore unclogging, and skin hydration.",
+        benefits:
+          "Removes impurities, nourishes the skin with essential hydration, and leaves a fresh, smooth, and radiant glow.",
+      },
     ],
   },
   {

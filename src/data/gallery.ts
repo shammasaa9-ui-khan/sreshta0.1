@@ -1,9 +1,9 @@
 export const videos = [
   {
     id: 1,
-    title: "Inside Sreshta Ayurveda — Holistic Healing",
-    thumbnail: "/images/about/facility1.webp",
-    videoSrc: "/videos/hero-video.mp4",
+    title: "Ayurvedic Head, Neck & Face Massage",
+    thumbnail: "https://i.ytimg.com/vi/mikcHPJH7iI/hqdefault.jpg",
+    youtubeId: "mikcHPJH7iI",
   },
   {
     id: 2,
@@ -13,8 +13,8 @@ export const videos = [
   },
   {
     id: 3,
-    title: "A Day at Sreshta Multispeciality Ayurveda",
-    thumbnail: "/images/about/facility1.webp",
-    videoSrc: "/videos/Sreshta_refined_exterior.mp4",
+    title: "Ayurvedic Cosmetology & Facial Care",
+    thumbnail: "https://i.ytimg.com/vi/8RnETHAoLmk/hqdefault.jpg",
+    youtubeId: "8RnETHAoLmk",
   },
 ];

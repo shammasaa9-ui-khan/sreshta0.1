@@ -9,7 +9,8 @@ import { Container } from "../../common/Container";
 
 interface Video {
   id: string | number;
-  youtubeId: string;
+  youtubeId?: string;
+  videoSrc?: string;
   thumbnail: string;
   name: string;
   location: string;
@@ -127,7 +128,7 @@ export const VideoCarouselSection = ({ videos }: VideoCarouselSectionProps) => {
                   transition={{ duration: 0.5, ease: "easeInOut" }}
                   className="absolute w-[240px] h-[240px] md:w-[350px] md:h-[350px] rounded-3xl overflow-hidden cursor-pointer shadow-xl"
                   onClick={() => {
-                    if (isActive) openVideo(video.youtubeId);
+                    if (isActive) openVideo(video.videoSrc || video.youtubeId || "");
                     else if (relativeIndex > 0) handleNext();
                     else handlePrev();
                   }}
@@ -136,7 +137,7 @@ export const VideoCarouselSection = ({ videos }: VideoCarouselSectionProps) => {
                     src={video.thumbnail}
                     alt={video.name}
                     fill
-                    className="object-cover"
+                    className="object-cover scale-[1.85]"
                   />
                   {isActive && (
                     <motion.div
@@ -209,12 +210,22 @@ export const VideoCarouselSection = ({ videos }: VideoCarouselSectionProps) => {
                   className="relative w-full max-w-5xl aspect-video bg-black rounded-xl overflow-hidden shadow-2xl"
                   onClick={(e) => e.stopPropagation()}
                 >
-                  <iframe
-                    src={`https://www.youtube.com/embed/${activeVideoId}?autoplay=1`}
-                    className="w-full h-full"
-                    allowFullScreen
-                    allow="autoplay"
-                  />
+                  {activeVideoId.startsWith("/") ? (
+                    <video
+                      src={activeVideoId}
+                      controls
+                      autoPlay
+                      playsInline
+                      className="w-full h-full object-contain"
+                    />
+                  ) : (
+                    <iframe
+                      src={`https://www.youtube.com/embed/${activeVideoId}?autoplay=1`}
+                      className="w-full h-full"
+                      allowFullScreen
+                      allow="autoplay"
+                    />
+                  )}
                 </div>
               </motion.div>
             )}

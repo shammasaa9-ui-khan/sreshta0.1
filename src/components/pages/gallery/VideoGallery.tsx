@@ -82,6 +82,7 @@ export const VideoGallery = () => {
   const [activeVideo, setActiveVideo] = useState<{
     videoSrc?: string;
     youtubeId?: string;
+    instagramUrl?: string;
   } | null>(null);
 
   // Optional: Prevent scrolling on the background body when the modal is open
@@ -205,6 +206,16 @@ export const VideoGallery = () => {
                   autoPlay
                   className="w-full h-full object-contain"
                 />
+              ) : activeVideo.instagramUrl ? (
+                <div className="w-full h-full flex items-center justify-center bg-black overflow-hidden">
+                  <iframe
+                    src={activeVideo.instagramUrl}
+                    title="Instagram Reel"
+                    scrolling="no"
+                    className="w-[420px] h-[780px] shrink-0 border-0 overflow-hidden scale-[0.42] sm:scale-[0.58] md:scale-[0.72] origin-center"
+                    allowFullScreen
+                  />
+                </div>
               ) : (
                 <iframe
                   width="100%"
