@@ -179,12 +179,12 @@ export const VideoGallery = () => {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.3 }}
-            className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/95 backdrop-blur-md p-4 md:p-10"
+            className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/95 backdrop-blur-md p-0 md:p-10"
             onClick={() => setActiveVideo(null)}
           >
             {/* Close Button */}
             <button
-              className="absolute top-6 right-6 md:top-10 md:right-10 text-white/70 hover:text-white transition-colors z-[10000]"
+              className="absolute top-4 right-4 md:top-10 md:right-10 rounded-full bg-black/50 p-1.5 text-white/90 hover:text-white transition-colors z-[10001]"
               onClick={() => setActiveVideo(null)}
             >
               <X className="w-8 h-8 md:w-10 md:h-10" />
@@ -196,7 +196,11 @@ export const VideoGallery = () => {
               animate={{ scale: 1, opacity: 1 }}
               exit={{ scale: 0.95, opacity: 0 }}
               transition={{ duration: 0.3, delay: 0.1 }}
-              className="relative w-full max-w-5xl aspect-video bg-black rounded-xl lg:rounded-2xl overflow-hidden shadow-2xl border border-white/10 z-[10000]"
+              className={`relative w-full bg-black overflow-hidden shadow-2xl border border-white/10 z-[10000] ${
+                activeVideo.youtubeId
+                  ? "h-[100dvh] md:h-auto md:max-w-5xl md:aspect-video md:rounded-2xl"
+                  : "max-w-5xl aspect-video rounded-xl lg:rounded-2xl"
+              }`}
               onClick={(e) => e.stopPropagation()}
             >
               {activeVideo.videoSrc ? (
@@ -220,7 +224,7 @@ export const VideoGallery = () => {
                 <iframe
                   width="100%"
                   height="100%"
-                  src={`https://www.youtube.com/embed/${activeVideo.youtubeId}?autoplay=1&rel=0`}
+                  src={`https://www.youtube.com/embed/${activeVideo.youtubeId}?autoplay=1&playsinline=1&rel=0`}
                   title="YouTube video player"
                   frameBorder="0"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"

@@ -197,17 +197,21 @@ export const VideoCarouselSection = ({ videos }: VideoCarouselSectionProps) => {
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 exit={{ opacity: 0 }}
-                className="fixed inset-0 z-[99999] flex items-center justify-center bg-black/90 p-4"
+                className="fixed inset-0 z-[99999] flex items-center justify-center bg-black/90 p-0 md:p-4"
                 onClick={closeVideo}
               >
                 <button
                   onClick={closeVideo}
-                  className="absolute top-6 right-6 text-white/70 hover:text-white"
+                  className="absolute top-4 right-4 md:top-6 md:right-6 z-20 rounded-full bg-black/50 p-1.5 text-white/90 hover:text-white"
                 >
-                  <X className="w-10 h-10" />
+                  <X className="w-8 h-8 md:w-10 md:h-10" />
                 </button>
                 <div
-                  className="relative w-full max-w-5xl aspect-video bg-black rounded-xl overflow-hidden shadow-2xl"
+                  className={`relative w-full bg-black overflow-hidden shadow-2xl ${
+                    !activeVideoId.startsWith("/")
+                      ? "h-[100dvh] md:h-auto md:max-w-5xl md:aspect-video md:rounded-xl"
+                      : "max-w-5xl aspect-video rounded-xl"
+                  }`}
                   onClick={(e) => e.stopPropagation()}
                 >
                   {activeVideoId.startsWith("/") ? (
@@ -220,10 +224,10 @@ export const VideoCarouselSection = ({ videos }: VideoCarouselSectionProps) => {
                     />
                   ) : (
                     <iframe
-                      src={`https://www.youtube.com/embed/${activeVideoId}?autoplay=1`}
-                      className="w-full h-full"
+                      src={`https://www.youtube.com/embed/${activeVideoId}?autoplay=1&playsinline=1&rel=0`}
+                      className="w-full h-full border-0"
                       allowFullScreen
-                      allow="autoplay"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                     />
                   )}
                 </div>
