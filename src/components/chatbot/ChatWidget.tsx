@@ -51,7 +51,7 @@ export default function ChatWidget() {
   };
 
   return (
-    <div className="fixed bottom-[5%] right-[5%] z-[9999] flex flex-col items-end pointer-events-none">
+    <div className="fixed bottom-32 md:bottom-24 right-[5%] z-[9999] flex flex-col items-end pointer-events-none">
       <AnimatePresence>
         {isOpen && (
           <div className="pointer-events-auto origin-bottom-right w-full sm:w-auto">
