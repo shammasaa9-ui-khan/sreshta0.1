@@ -10,7 +10,17 @@ export const FooterBottom = () => {
         <p className="text-center md:text-left text-xs sm:text-sm">
           © 2023 - {currentYear} Sreshta-Ayurvedic Way of Advanced Care.{" "}
           <br className="md:hidden" />
-          All rights reserved.
+          All rights reserved.{" "}
+          <br className="md:hidden" />
+          Developed By{" "}
+          <a
+            href="https://seabrand.in"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[#C9A86A] font-medium hover:underline transition-colors"
+          >
+            SEABRAND AI
+          </a>
         </p>
 
         <div className="hidden md:flex flex-wrap items-center justify-center gap-x-8 gap-y-4">
