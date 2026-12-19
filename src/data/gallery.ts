@@ -1,4 +1,13 @@
-export const videos = [
+export interface GalleryVideo {
+  id: number;
+  title: string;
+  thumbnail: string;
+  youtubeId?: string;
+  videoSrc?: string;
+  instagramUrl?: string;
+}
+
+export const videos: GalleryVideo[] = [
   {
     id: 1,
     title: "Ayurvedic Head, Neck & Face Massage",
