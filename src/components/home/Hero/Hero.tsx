@@ -1,9 +1,9 @@
 "use client";
 
 import { motion, Variants } from "framer-motion";
+import { HeroBackground } from "./HeroBackground";
 import { HeroContent, heroParagraphText } from "./HeroContent";
 import { HeroActions } from "./HeroActions";
-import { HeroImageSlider } from "./HeroImageSlider";
 import { Container } from "../../common/Container";
 
 export default function Hero() {
@@ -25,57 +25,22 @@ export default function Hero() {
   };
 
   return (
-    // REMOVED: bg-[#F8F5EF] so there is no solid color blocking the image
-    <section className="relative w-full bg-[#F8F5EF] overflow-hidden pt-4 pb-10 lg:pt-0 lg:pb-0 lg:flex lg:items-center lg:min-h-[calc(100vh-90px)]">
+    <section className="relative w-full overflow-hidden pt-24 pb-16 lg:pt-28 lg:pb-12 lg:flex lg:items-center lg:min-h-screen">
+      <HeroBackground />
 
       <Container>
-        {/* Mobile Layout: Heading (2 lines) -> Image -> Paragraph -> Button */}
-        <div className="block lg:hidden relative z-10 text-center">
+        <motion.div
+          className="w-full lg:w-1/2 flex flex-col items-center lg:items-start text-center lg:text-left z-10 relative"
+          variants={containerVariants}
+          initial="hidden"
+          animate="visible"
+        >
           <HeroContent itemVariants={itemVariants} />
-          <div className="-mt-2 mb-2 w-full">
-            <HeroImageSlider itemVariants={itemVariants} />
-          </div>
-          <motion.p
-            variants={containerVariants}
-            initial="hidden"
-            animate="visible"
-            className="text-sm leading-relaxed text-[#1F3D35]/80 text-justify"
-          >
-            {heroParagraphText.split(" ").map((word, index) => (
-              <span
-                key={index}
-                className="inline-block overflow-hidden align-bottom pb-1"
-              >
-                <motion.span variants={itemVariants} className="inline-block">
-                  {word}&nbsp;
-                </motion.span>
-              </span>
-            ))}
-          </motion.p>
+          <p className="block lg:hidden text-sm leading-relaxed text-[#1F3D35]/80 text-justify mt-2">
+            {heroParagraphText}
+          </p>
           <HeroActions itemVariants={itemVariants} />
-        </div>
-
-        {/* Desktop Layout: 2-column side-by-side */}
-        <div className="hidden lg:flex lg:flex-row lg:items-center lg:gap-12 relative z-10">
-          <motion.div
-            className="w-1/2 flex flex-col items-start text-left"
-            variants={containerVariants}
-            initial="hidden"
-            animate="visible"
-          >
-            <HeroContent itemVariants={itemVariants} />
-            <HeroActions itemVariants={itemVariants} />
-          </motion.div>
-
-          <motion.div
-            className="w-1/2"
-            variants={containerVariants}
-            initial="hidden"
-            animate="visible"
-          >
-            <HeroImageSlider itemVariants={itemVariants} />
-          </motion.div>
-        </div>
+        </motion.div>
       </Container>
     </section>
   );

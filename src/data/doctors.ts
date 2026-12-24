@@ -20,7 +20,7 @@ export const doctorsDetails = [
       "UG (Vishnu Ayurveda), PG in Dravyagunavijnana (Amrita School), PG Diploma in Ayurvedic Cosmetology",
     description:
       "Dr. Nanditha M, the chief consultant physician at Sreshta completed her UG from Vishnu Ayurveda College Shornur and PG in Dravyagunavijnana from Amrita School of Ayurveda, Kollam. She has also done a Post graduate diploma in Ayurvedic Cosmetology. Her calm and pleasing personality has earned acceptance from her patients. She handles cases focused on Ayurvedic principles. She is well aware of Panchakarma therapies, beauty treatments and guiding patients in following diet and lifestyle changes.",
-    image: "/images/doctors/dr_Nanditha.webp",
+    image: "/images/doctors/dr_Nanditha_new.webp",
   },
   {
     id: 2,
@@ -32,7 +32,7 @@ export const doctorsDetails = [
       "PG Diploma in Guidance and Counseling (Annamalai University)",
     description:
       "Dr. Madhavikutty M deals with the guidance and counseling wing of Sreshta. She completed her Post graduate diploma in guidance and counseling from Annamalai University, Chennai. She is well experienced in treating cases like postpartum depression, premarital and postmarital issues, child counseling etc. Her calm and pleasing personality ensures the patients benefits from the sittings.",
-    image: "/images/doctors/dr_Madhavikutty.webp",
+    image: "/images/doctors/dr_Madhavikutty_new.webp",
   },
   {
     id: 5,
@@ -44,7 +44,7 @@ export const doctorsDetails = [
       "BAMS (Kerala University of Health Sciences), Specialized training in Prasoothi Tantra & Streeroga (CISSDRA, SDM College of Ayurveda & Hospital)",
     description:
       "Dr. Amrutha is a traditionally trained Ayurvedic physician from Kerala, India — the homeland of authentic Panchakarma. She graduated from Kerala University of Health Sciences and pursued advanced clinical training under senior Ayurveda scholars across Kerala.\nWith a dedicated focus on women’s health, she completed specialized training in Prasoothi Tantra and Streeroga (Ayurvedic Gynecology & Obstetrics) through CISSDRA (Center for International Studies, Skill Development and Research in Ayurveda) at SDM College of Ayurveda & Hospital.\nHer practice reflects the depth of classical Ayurveda — personalized, constitution-based, and deeply restorative.\n\nDr. Amrutha works with discerning clients who seek more than temporary relief. Her methodology integrates:\n• Individualized dosha-based assessments\n• Classical herbal formulations\n• Authentic Panchakarma detoxification programs\n• Women-centered hormonal and reproductive care\n• Lifestyle and nutritional guidance aligned to Ayurvedic principles.\n\nShe has particular expertise in:\n• Hormonal balance & PCOS\n• Fertility support\n• Skin and stress-related disorders\n• Neurological imbalances.\n\nFor international and NRI patients, Dr. Amrutha offers a discreet, supportive environment rooted in empathy and respect. Her approach is non-judgmental, deeply attentive, and culturally sensitive — honoring both traditional Ayurvedic wisdom and modern lifestyle realities.\nShe believes that healing is a return to one’s natural state of balance — physically, emotionally, and energetically.\nFor those seeking authentic Kerala Ayurveda with personalized excellence, her practice offers a refined path to lasting vitality and inner harmony.",
-    image: "/images/doctors/Dr. Amrutha, BAMS.jpeg",
+    image: "/images/doctors/dr_amrutha_new.webp",
   },
   {
     id: 6,

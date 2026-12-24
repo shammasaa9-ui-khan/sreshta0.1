@@ -137,7 +137,7 @@ export const VideoCarouselSection = ({ videos }: VideoCarouselSectionProps) => {
                     src={video.thumbnail}
                     alt={video.name}
                     fill
-                    className="object-cover scale-[1.85]"
+                    className="object-cover"
                   />
                   {isActive && (
                     <motion.div

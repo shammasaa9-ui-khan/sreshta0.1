@@ -13,7 +13,7 @@ export const videoData = [
     name: "Sreshta Patient Story 1",
     location: "Kerala, India",
     treatment: "Ayurvedic Care",
-    thumbnail: "https://i.ytimg.com/vi/b43IF3h-7ik/hq2.jpg",
+    thumbnail: "/images/testimonial/thumb-1.webp",
     youtubeId: "b43IF3h-7ik",
   },
   {
@@ -21,7 +21,7 @@ export const videoData = [
     name: "Sreshta Patient Story 2",
     location: "Kerala, India",
     treatment: "Ayurvedic Care",
-    thumbnail: "https://i.ytimg.com/vi/FrumiX_sHm8/hq2.jpg",
+    thumbnail: "/images/testimonial/thumb-2.webp",
     youtubeId: "FrumiX_sHm8",
   },
   {
@@ -29,7 +29,7 @@ export const videoData = [
     name: "Sreshta Patient Story 3",
     location: "Kerala, India",
     treatment: "Ayurvedic Care",
-    thumbnail: "https://i.ytimg.com/vi/PtQXd-3I2rc/hq2.jpg",
+    thumbnail: "/images/testimonial/thumb-3.webp",
     youtubeId: "PtQXd-3I2rc",
   },
   {
@@ -37,7 +37,7 @@ export const videoData = [
     name: "Sreshta Patient Story 4",
     location: "Kerala, India",
     treatment: "Ayurvedic Care",
-    thumbnail: "https://i.ytimg.com/vi/04GGZDmHCzM/hq2.jpg",
+    thumbnail: "/images/testimonial/thumb-4.webp",
     youtubeId: "04GGZDmHCzM",
   },
   {
@@ -45,7 +45,7 @@ export const videoData = [
     name: "Sreshta Patient Story 5",
     location: "Kerala, India",
     treatment: "Ayurvedic Care",
-    thumbnail: "https://i.ytimg.com/vi/E6xySdDu4NM/hq2.jpg",
+    thumbnail: "/images/testimonial/thumb-5.webp",
     youtubeId: "E6xySdDu4NM",
   },
 ];
