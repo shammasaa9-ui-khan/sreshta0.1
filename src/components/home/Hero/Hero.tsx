@@ -26,7 +26,7 @@ export default function Hero() {
 
   return (
     <section className="w-full">
-      <div className="relative w-full overflow-hidden min-h-[55svh] flex items-start lg:items-center pt-24 pb-16 lg:pt-28 lg:pb-12 lg:min-h-screen">
+      <div className="relative w-full overflow-hidden min-h-[68svh] sm:min-h-[70svh] flex items-start lg:items-center pt-20 sm:pt-24 pb-16 lg:pt-28 lg:pb-12 lg:min-h-screen">
         <HeroBackground />
 
         <Container>

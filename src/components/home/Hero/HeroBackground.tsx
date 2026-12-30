@@ -12,7 +12,7 @@ export const HeroBackground = () => {
         
         {/* The pure background image */}
         <div 
-          className="absolute inset-0 bg-[url('/images/hero/heroimg.webp')] bg-no-repeat bg-[position:80%_center] lg:bg-center bg-cover" 
+          className="absolute inset-0 bg-[url('/images/hero/heroimg.webp')] bg-no-repeat bg-[position:78%_bottom] lg:bg-center bg-cover" 
         />
 
         {/* Optional: Add a very slight dark overlay just to make the white text readable. 
