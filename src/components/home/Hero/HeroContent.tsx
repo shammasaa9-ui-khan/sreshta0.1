@@ -29,7 +29,7 @@ export const HeroContent = ({ itemVariants }: HeroContentProps) => {
       </div>
 
       {/* 2. Heading Animation (Line-by-Line with your custom mobile breaks) */}
-      <h1 className="mt-2 mb-5 font-serif font-bold lg:font-normal text-xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl leading-[1.3] md:leading-[1.12] text-[#1F3D35] tracking-tight text-center lg:text-left">
+      <h1 className="mt-2 mb-5 font-serif font-bold lg:font-normal text-3xl sm:text-4xl md:text-5xl lg:text-5xl xl:text-6xl leading-[1.2] md:leading-[1.12] text-[#1F3D35] tracking-tight text-center lg:text-left">
         <span className="inline-block overflow-hidden align-bottom pb-1 md:pb-2">
           <motion.span variants={itemVariants} className="inline-block">
             Sreshta
