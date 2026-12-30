@@ -34,7 +34,8 @@ export const HeroActions = ({ itemVariants }: HeroActionsProps) => {
                   rounded-xl 
                   border 
                   border-[#2F5D50] 
-                  bg-transparent 
+                  bg-[#2F5D50] 
+                  lg:bg-transparent 
                   px-5 
                   py-2.5 
                   text-sm 
@@ -42,15 +43,17 @@ export const HeroActions = ({ itemVariants }: HeroActionsProps) => {
                   lg:py-4 
                   lg:text-base 
                   font-medium 
-                  text-[#2F5D50] 
+                  text-white 
+                  lg:text-[#2F5D50] 
+                  lg:hover:bg-[#2F5D50] 
+                  hover:text-white 
                   transition-all 
                   duration-300 
-                  hover:text-white 
                   hover:shadow-lg 
                   hover:shadow-[#2F5D50]/20
                 "
               >
-                <span className="absolute inset-0 translate-y-full bg-[#2F5D50] transition-transform duration-300 ease-out group-hover:translate-y-0" />
+                <span className="absolute inset-0 translate-y-full bg-[#1F3D35] lg:bg-[#2F5D50] transition-transform duration-300 ease-out group-hover:translate-y-0" />
                 <span className="relative z-10 flex items-center gap-3">
                   Explore all treatments
                   <ArrowRight className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" />

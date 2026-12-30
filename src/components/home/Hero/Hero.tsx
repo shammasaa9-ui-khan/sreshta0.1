@@ -25,23 +25,39 @@ export default function Hero() {
   };
 
   return (
-    <section className="relative w-full overflow-hidden pt-24 pb-16 lg:pt-28 lg:pb-12 lg:flex lg:items-center lg:min-h-screen">
-      <HeroBackground />
+    <section className="w-full">
+      <div className="relative w-full overflow-hidden min-h-[55svh] flex items-start lg:items-center pt-24 pb-16 lg:pt-28 lg:pb-12 lg:min-h-screen">
+        <HeroBackground />
 
-      <Container>
-        <motion.div
-          className="w-full lg:w-1/2 flex flex-col items-center lg:items-start text-center lg:text-left z-10 relative"
-          variants={containerVariants}
-          initial="hidden"
-          animate="visible"
-        >
-          <HeroContent itemVariants={itemVariants} />
-          <p className="block lg:hidden text-sm leading-relaxed text-[#1F3D35]/80 text-justify mt-2">
+        <Container>
+          <motion.div
+            className="w-full lg:w-1/2 flex flex-col items-center lg:items-start text-center lg:text-left z-10 relative"
+            variants={containerVariants}
+            initial="hidden"
+            animate="visible"
+          >
+            <HeroContent itemVariants={itemVariants} />
+            <div className="hidden lg:block w-full">
+              <HeroActions itemVariants={itemVariants} />
+            </div>
+          </motion.div>
+        </Container>
+      </div>
+
+      {/* Mobile/tablet only: place the hero paragraph and button below the hero image */}
+      <motion.div
+        className="block lg:hidden bg-[#F8F5EF] py-6"
+        variants={containerVariants}
+        initial="hidden"
+        animate="visible"
+      >
+        <Container>
+          <p className="text-sm leading-relaxed text-[#1F3D35]/85 text-justify">
             {heroParagraphText}
           </p>
           <HeroActions itemVariants={itemVariants} />
-        </motion.div>
-      </Container>
+        </Container>
+      </motion.div>
     </section>
   );
 }

@@ -73,20 +73,23 @@ export const TreatmentsPreview = () => {
       rounded-xl
       border
       border-[#2F5D50]
-      bg-transparent
+      bg-[#2F5D50]
+      lg:bg-transparent
       px-8
       py-4
       font-medium
-      text-[#2F5D50]
+      text-white
+      lg:text-[#2F5D50]
       transition-all
       duration-300
+      lg:hover:bg-[#2F5D50]
       hover:text-white
       hover:shadow-lg
       hover:shadow-[#2F5D50]/20
     "
   >
     {/* Animated Background (Slides up on hover) */}
-    <span className="absolute inset-0 translate-y-full bg-[#2F5D50] transition-transform duration-300 ease-out group-hover:translate-y-0" />
+    <span className="absolute inset-0 translate-y-full bg-[#1F3D35] lg:bg-[#2F5D50] transition-transform duration-300 ease-out group-hover:translate-y-0" />
 
     {/* Content Wrapper (Keeps text and icon above the background) */}
     <span className="relative z-10 flex items-center gap-3">

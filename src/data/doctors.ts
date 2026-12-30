@@ -56,7 +56,7 @@ export const doctorsDetails = [
       "Bachelor of Ayurvedic Medicine and Surgery (BAMS) — Yenepoya Ayurvedic Medical College, Mangalore",
     description:
       "Areas of Expertise:\n• Cupping therapy\n• Kshara sutra\n• Siravyadha or blood letting therapy (including Hirudotherapy / Leech therapy)\n• Applied bandaging techniques\n\nKey Strengths:\n• Compassionate and patient-centered care\n• Strong clinical and diagnostic skills\n• Effective communication and counseling abilities\n• Expertise in holistic wellness and preventive healthcare\n• Leadership and team management skills\n• Commitment to ethical medical practice\n• Ability to build trust and rapport with patients\n• Organized and detail-oriented approach\n• Dedication to continuous learning and professional growth\n• Excellent interpersonal and problem-solving skills",
-    image: "/images/doctors/Dr. Fathima Alhan.jpeg",
+    image: "/images/doctors/Dr. Fathima Alhan.webp",
   },
   {
     id: 7,

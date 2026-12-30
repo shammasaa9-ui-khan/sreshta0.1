@@ -28,9 +28,9 @@ export const AboutCTA = () => {
             {/* Animated Primary Button */}
             <Link
               href="/contacts"
-              className="group/btn relative overflow-hidden inline-flex items-center justify-center gap-2 rounded-xl border border-[#2F5D50] bg-transparent px-8 py-4 font-medium text-[#2F5D50] transition-all duration-300 hover:text-white hover:border-[#2F5D50] cursor-pointer"
+              className="group/btn relative overflow-hidden inline-flex items-center justify-center gap-2 rounded-xl border border-[#2F5D50] bg-[#2F5D50] lg:bg-transparent px-8 py-4 font-medium text-white lg:text-[#2F5D50] transition-all duration-300 lg:hover:bg-[#2F5D50] hover:text-white hover:border-[#2F5D50] cursor-pointer"
             >
-              <span className="absolute inset-0 translate-y-full bg-[#2F5D50] transition-transform duration-300 ease-out group-hover/btn:translate-y-0" />
+              <span className="absolute inset-0 translate-y-full bg-[#1F3D35] lg:bg-[#2F5D50] transition-transform duration-300 ease-out group-hover/btn:translate-y-0" />
               <span className="relative z-10 flex items-center gap-2">
                 <CalendarCheck className="w-5 h-5" />
                 Book Consultation
@@ -40,7 +40,7 @@ export const AboutCTA = () => {
             {/* Subtle Secondary Button */}
             <Link
               href="/contacts"
-              className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#F8F5EF] border border-[#F8F5EF] px-8 py-4 font-medium text-[#2F5D50] transition-all duration-300 hover:bg-gray-100"
+              className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#F8F5EF] border border-[#F8F5EF] px-8 py-4 font-medium text-[#2F5D50] transition-all duration-300 hover:bg-[#2F5D50] hover:text-white hover:border-[#2F5D50]"
             >
               <PhoneCall className="w-5 h-5" />
               Contact Us

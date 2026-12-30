@@ -100,7 +100,7 @@ export const DoctorCard = ({
           <div className="mt-auto flex flex-col gap-2.5">
             <Link
               href={`/doctors/${id}`}
-              className="w-full flex items-center justify-center gap-2 rounded-xl border border-[#1F3D35]/20 px-6 py-3 text-sm font-semibold text-[#1F3D35] transition-all duration-300 hover:border-[#1F3D35] hover:bg-[#1F3D35]/5"
+              className="w-full flex items-center justify-center gap-2 rounded-xl border border-[#1F3D35]/20 px-6 py-3 text-sm font-semibold text-[#1F3D35] transition-all duration-300 hover:border-[#2F5D50] hover:bg-[#2F5D50] hover:text-white"
             >
               <span>More Details</span>
               <ArrowRight className="w-4 h-4" />

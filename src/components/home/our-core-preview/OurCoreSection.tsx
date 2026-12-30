@@ -133,13 +133,13 @@ export const OurCoreSection = () => {
             href="/our-core"
             className="
               group relative overflow-hidden inline-flex rounded-xl
-              border border-[#C9A86A] bg-transparent
-              px-8 py-4 font-medium text-[#C9A86A]
+              border border-[#F8F5EF] bg-[#F8F5EF]
+              px-8 py-4 font-medium text-[#1F3D35]
               transition-all duration-300
-              hover:text-[#2a4538] hover:shadow-lg hover:shadow-[#C9A86A]/20
+              hover:shadow-lg hover:shadow-[#C9A86A]/20
             "
           >
-            <span className="absolute inset-0 translate-y-full bg-[#C9A86A] transition-transform duration-300 ease-out group-hover:translate-y-0" />
+            <span className="absolute inset-0 translate-y-full bg-white transition-transform duration-300 ease-out group-hover:translate-y-0" />
             <span className="relative z-10 flex items-center gap-3">
               View All Core Therapies
               <ArrowRight className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" />

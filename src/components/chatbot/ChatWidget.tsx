@@ -4,6 +4,7 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import ChatWindow from "./ChatWindow";
 import { Message, defaultSuggestedQuestions } from "@/src/data/chatbot";
+import { findChatbotAnswer } from "@/src/lib/chatbot";
 import { MessageSquare } from "lucide-react";
 
 export default function ChatWidget() {
@@ -21,22 +22,18 @@ export default function ChatWidget() {
     setIsTyping(true);
 
     try {
-      const response = await fetch("/api/chatbot", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ message: text }),
-      });
-      const data = await response.json();
+      await new Promise((resolve) => setTimeout(resolve, 300));
+      const result = findChatbotAnswer(text);
 
       const botMessage: Message = {
         id: Date.now() + 1,
         sender: "bot",
-        text: data.reply,
+        text: result.answer,
       };
       setMessages((prev) => [...prev, botMessage]);
 
-      if (data.relatedQuestions) {
-        setCurrentSuggestions(data.relatedQuestions);
+      if (result.relatedQuestions) {
+        setCurrentSuggestions(result.relatedQuestions);
       }
     } catch (error) {
       const errorMessage: Message = {
@@ -51,7 +48,7 @@ export default function ChatWidget() {
   };
 
   return (
-    <div className="fixed bottom-32 md:bottom-24 right-[5%] z-[9999] flex flex-col items-end pointer-events-none">
+    <div className="fixed bottom-32 md:bottom-24 right-[5%] z-[90] flex flex-col items-end pointer-events-none">
       <AnimatePresence>
         {isOpen && (
           <div className="pointer-events-auto origin-bottom-right w-full sm:w-auto">

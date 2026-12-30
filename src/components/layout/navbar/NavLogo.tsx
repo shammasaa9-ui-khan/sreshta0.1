@@ -10,7 +10,7 @@ export const NavLogo = () => {
         width={145}
         height={40}
         priority
-        className="object-contain w-auto"
+        className="object-contain h-10 w-auto"
       />
     </Link>
   );
