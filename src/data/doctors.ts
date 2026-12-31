@@ -49,7 +49,7 @@ export const doctorsDetails = [
   {
     id: 6,
     name: "Dr. Fathima Alhan",
-    designation: "Regional Medical Officer",
+    designation: "Resident Medical Officer",
     specialization: "Ayurveda",
     experience: "Experienced",
     qualifications:
@@ -57,17 +57,5 @@ export const doctorsDetails = [
     description:
       "Areas of Expertise:\n• Cupping therapy\n• Kshara sutra\n• Siravyadha or blood letting therapy (including Hirudotherapy / Leech therapy)\n• Applied bandaging techniques\n\nKey Strengths:\n• Compassionate and patient-centered care\n• Strong clinical and diagnostic skills\n• Effective communication and counseling abilities\n• Expertise in holistic wellness and preventive healthcare\n• Leadership and team management skills\n• Commitment to ethical medical practice\n• Ability to build trust and rapport with patients\n• Organized and detail-oriented approach\n• Dedication to continuous learning and professional growth\n• Excellent interpersonal and problem-solving skills",
     image: "/images/doctors/Dr. Fathima Alhan.webp",
-  },
-  {
-    id: 7,
-    name: "Dr. Sneha | BAMS",
-    designation: "Ayurvedic Practitioner | Kerala (KUHS)",
-    specialization:
-      "Pain & Stress | Postnatal & Women's Care | Lifestyle & Dietary guidance | Panchakarma • Marma • Agnikarma • Leech Therapy",
-    experience: "Experienced",
-    qualifications: "BAMS (Kerala University of Health Sciences)",
-    description:
-      "Qualified Ayurvedic Physician (BAMS, KUHS) with clinical experience across government Ayurveda hospitals, dispensaries, and private practice in both OPD and IPD settings. Experienced in managing musculoskeletal pain, stress disorders and postnatal care through individualized Ayurvedic protocols. Dedicated to combining classical Ayurvedic wisdom with contemporary clinical insights to deliver patient-centered, holistic care.\n\nAreas of Clinical Focus:\n• Diagnostics & Assessment: Individualized Ayurvedic patient evaluation (Prakriti and Vikriti analysis) and clinical diagnosis.\n• Core Specialties: Pain and stress management, postnatal care, and women's wellness.\n• Therapeutics: Panchakarma and traditional Ayurvedic detoxification therapies.\n• Preventive Care: Structured patient follow-ups, health education, and personalized lifestyle and dietary guidance.\n\nFor patients seeking authentic Ayurvedic care in a supportive environment, Dr. Sneha follows an individualized approach rooted in classical principles. She believes true healing extends beyond symptom relief—focusing on restoring systemic balance, enhancing overall well-being, and supporting a sustainable, healthier quality of life.",
-    image: "/images/doctors/sneha.webp",
   },
 ];

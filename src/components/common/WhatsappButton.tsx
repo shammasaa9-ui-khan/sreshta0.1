@@ -68,7 +68,7 @@ import { motion } from "framer-motion";
 import Link from "next/link";
 
 export const WhatsAppButton = () => {
-  const phoneNumber = "918921518790"; 
+  const phoneNumber = "918075870435"; 
   const defaultMessage = "Hello, I would like to know more about your Ayurvedic treatments";
   
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(defaultMessage)}`;

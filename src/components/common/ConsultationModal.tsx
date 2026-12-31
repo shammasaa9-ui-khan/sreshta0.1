@@ -96,7 +96,7 @@ export default function ConsultationModal({
       setErrors(newErrors);
     } else {
       setErrors({});
-      const whatsappNumber = "918921518790";
+      const whatsappNumber = "918075870435";
       const lines = [
         "*SRESHTA AYURVEDA*",
         "━━━━━━━━━━━━━━━━━━━━",

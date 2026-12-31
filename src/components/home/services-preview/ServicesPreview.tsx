@@ -167,7 +167,7 @@ export const ServicesPreview = () => {
           <div className="relative w-full h-auto lg:h-150 mt-2 lg:mt-0 grid grid-cols-2 gap-3 sm:gap-4 lg:block">
             {/* 1. Top Image */}
             <StaggeredImageCard
-              src="/images/services/each/nasyam.webp"
+              src="/images/services/ayurveda-therapies.jpg"
               title="Ayurveda Therapies"
               href="/services/ayurveda-therapies"
               className="relative col-span-2 h-55 sm:h-75 lg:absolute lg:top-0 lg:left-0 lg:w-[50%] lg:h-[65%] z-10"
